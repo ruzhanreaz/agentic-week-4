@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid":"s001","query":"২০২৬ সালের ডিসেম্বরে বার্ষিক ক্রীড়া প্রতিযোগিতা কবে?","user_role":"student","relevant":["IIT-2026-071"],"slice":"bangla"}
+{"qid":"s002","query":"CSE 4103 মেকআপ ক্লাস কবে হবে?","user_role":"student","relevant":["IIT-2026-190"],"slice":"bangla→english"}
+{"qid":"s003","query":"open source careers er workshop kobe?","user_role":"student","relevant":["IIT-2026-020"],"slice":"banglish"}
+{"qid":"s004","query":"What is the application deadline for a CSE 2201 teaching assistant role?","user_role":"student","relevant":["IIT-2026-011"],"slice":"course_code"}
+{"qid":"s005","query":"Which projector quotation notice has the 14 December 2026 submission deadline?","user_role":"student","relevant":["IIT-2026-010"],"slice":"date"}
+{"qid":"s006","query":"In the 1st semester 2025 midterm schedule, when is CSE 2201?","user_role":"student","relevant":["IIT-2026-006"],"slice":"table"}
+{"qid":"s007","query":"How early should faculty report for the 3rd semester examination?","user_role":"faculty","relevant":["IIT-2026-013"],"slice":"permission"}
+{"qid":"s008","query":"CSE 4103 midterm date and time in the 7th semester schedule","user_role":"student","relevant":["IIT-2026-088"],"slice":"stale"}
+{"qid":"s009","query":"What is the revised 2026-27 BSSE semester fee amount?","user_role":"student","relevant":["IIT-2026-102"],"slice":"stale"}
+{"qid":"s010","query":"Does IIT lend laptops to students?","user_role":"student","relevant":[],"slice":"no_answer"}
