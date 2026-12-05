@@ -1,0 +1,32 @@
+name: retrieval
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Pick dependencies
+        id: deps
+        run: |
+          if grep -Eq '^retriever:\s*(dense|hybrid)' config.yaml; then
+            echo "file=requirements-dense.txt" >> "$GITHUB_OUTPUT"
+          else
+            echo "file=requirements.txt" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Cache model and embeddings
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            .cache
+          key: models-${{ hashFiles('config.yaml', 'data/notices.jsonl') }}
+          restore-keys: models-
+      - run: pip install -r ${{ steps.deps.outputs.file }}
+      - run: pytest -q
+      - run: python -m retrieval.report
